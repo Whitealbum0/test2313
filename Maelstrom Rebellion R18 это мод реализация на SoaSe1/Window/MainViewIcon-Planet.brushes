@@ -1,0 +1,1025 @@
+TXT2
+SinsArchiveVersion 194
+onlyLoadOnDemand FALSE
+brushCount 204
+brush
+	name "MAINVIEWICON_PLANET_GREENHOUSE"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 1 , 1105 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_GREENHOUSE_UNDETECTED"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 1 , 1044 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_OCEANIC"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 104 , 1105 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_OCEANIC_UNDETECTED"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 104 , 1044 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_FERRUS"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 155 , 1105 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_FERRUS_UNDETECTED"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 155 , 1044 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_BARREN"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 52 , 1105 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_BARREN_UNDETECTED"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 52 , 1044 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_PINKTEMP"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 529 , 629 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_UNKNOWN"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 969 , 770 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_PLASMASTORM"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 714 , 704 , 65 , 65 ]
+brush
+	name "MAINVIEWICON_PLANET_MAGNETICCLOUD"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 800 , 704 , 65 , 65 ]
+brush
+	name "MAINVIEWICON_PLANET_WORMHOLE"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 800 , 638 , 65 , 65 ]
+brush
+	name "MAINVIEWICON_PLANET_OCCUPATION"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 731 , 653 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_TERRAN0"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 714 , 770 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_TERRAN1"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 714 , 821 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_TERRAN2"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 714 , 872 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ICE0"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 765 , 770 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ICE1"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 765 , 821 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ICE2"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 765 , 872 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ICE3"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 765 , 872 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_VOLCANIC0"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 816 , 770 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_VOLCANIC1"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 816 , 821 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_VOLCANIC2"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 816 , 872 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_DESERT0"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 867 , 770 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_DESERT1"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 867 , 821 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_DESERT2"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 867 , 872 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_GASGIANT0"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 918 , 719 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_GASGIANT1"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 867 , 719 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_MOON0"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 664 , 896 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_SHATTERED_MOON"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 897 , 1536 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_SHIP_GRAVEYARD"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 897 , 1603 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_COMET"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 947 , 1601 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ANTIMATTER_FOUNTAIN"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 948 , 1468 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ASTEROID0"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 918 , 770 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ASTEROID1"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 918 , 821 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ASTEROID2"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 918 , 872 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ASTEROID3"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 918 , 668 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ASTEROID4"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 969 , 668 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ASTEROIDBELT"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 867 , 923 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ASTEROIDCRESCENT"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 867 , 974 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ASTEROIDFIELD"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 918 , 974 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ASTEROIDLINE"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 969 , 974 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ASTEROIDSPACEJUNK0"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 867 , 668 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ASTEROIDSPACEJUNK1"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 867 , 668 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ASTEROIDSPACEJUNK2"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 867 , 668 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_PIRATEBASE"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 969 , 719 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_DEADASTEROID0"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 918 , 923 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_DEADASTEROID1"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 918 , 923 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_DEADASTEROID2"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 918 , 923 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_DEADASTEROID3"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 918 , 923 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_DEADASTEROID4"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 918 , 923 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_PLASMASTORM"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 958 , 154 , 65 , 65 ]
+brush
+	name "MAINVIEWICON_PLANET_ICE_FIELD"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 940 , 1193 , 65 , 65 ]
+brush
+	name "MAINVIEWICON_PLANET_RADIATION_STORM"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 940 , 1260 , 65 , 65 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_MAGNETICCLOUD"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 958 , 220 , 65 , 65 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_WORMHOLE"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 892 , 154 , 65 , 65 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_OCCUPATION"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 855 , 236 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_TERRAN0"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 535 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_TERRAN1"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 535 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_TERRAN2"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 535 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ICE0"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 586 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ICE1"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 586 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ICE2"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 586 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ICE3"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 586 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_VOLCANIC0"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 637 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_VOLCANIC1"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 637 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_VOLCANIC2"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 637 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_DESERT0"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 688 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_DESERT1"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 688 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_DESERT2"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 688 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_GASGIANT0"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 943 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_GASGIANT1"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 943 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_MOON0"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 906 , 239 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_SHATTERED_MOON"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 846 , 1536 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_SHIP_GRAVEYARD"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 897 , 1654 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_COMET"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 947 , 1667 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ANTIMATTER_FOUNTAIN"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 948 , 1536 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ASTEROID0"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 739 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ASTEROID1"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 739 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ASTEROID2"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 739 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ASTEROID3"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 790 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ASTEROID4"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 790 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ASTEROIDBELT"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 841 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ASTEROIDCRESCENT"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 892 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ASTEROIDFIELD"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 841 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ASTEROIDLINE"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 892 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ASTEROIDSPACEJUNK0"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 943 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ASTEROIDSPACEJUNK1"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 943 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ASTEROIDSPACEJUNK2"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 943 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_PIRATEBASE"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 892 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_DEADASTEROID0"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 790 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_DEADASTEROID1"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 790 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_DEADASTEROID2"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 790 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_DEADASTEROID3"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 790 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_DEADASTEROID4"
+	content "Simple"
+	fileName "Icons_planets.dds"
+	pixelBox [ 790 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ANCIENTS"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 714 , 770 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ANCIENTS"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 535 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_BINARY"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 714 , 821 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_BINARY"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 535 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_FORTIFIED"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 714 , 872 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_FORTIFIED"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 535 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_GAS"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 765 , 770 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_GAS"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 586 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_INDUSTRIAL"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 765 , 821 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_INDUSTRIAL"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 586 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_METROPOLIS"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 765 , 872 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_METROPOLIS"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 586 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_MINERAL"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 816 , 770 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_MINERAL"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 637 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_WATER"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 816 , 821 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_WATER"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 637 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ARTIFICAL"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 867 , 770 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ARTIFICAL"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 688 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_AURA"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 816 , 872 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_AURA"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 637 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_EXTINCT"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 867 , 821 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_EXTINCT"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 688 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_PROTO"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 0 , 719 , 175 , 175 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_PROTO"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 175 , 719 , 175 , 175 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_AURORA"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 739 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_AURORA"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 918 , 770 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_CHTHONIAN"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 739 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_CHTHONIAN"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 918 , 821 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_DIASPORIAN"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 739 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_DIASPORIAN"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 918 , 872 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_DYSONSPHERE"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 790 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_DYSONSPHERE"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 969 , 770 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ENIGMA"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 790 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ENIGMA"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 969 , 821 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_FRIGIAN"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 790 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_FRIGIAN"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 969 , 872 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_HYPERION"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 841 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_HYPERION"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1020 , 770 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_LEGENDARY"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 688 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_LEGENDARY"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 867 , 872 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_MINING"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 841 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_MINING"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1020 , 821 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_NEOLUNA"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 841 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_NEOLUNA"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1020 , 872 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_NOVATERRAN"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 892 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_NOVATERRAN"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1071 , 770 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_PARADISE"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 892 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_PARADISE"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1071 , 821 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_RING"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 892 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_RING"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1071 , 872 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_TEMPEST"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 943 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_TEMPEST"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1122 , 770 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_TOXIC"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 943 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_TOXIC"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1122 , 821 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_UTOPIAN"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 943 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_UTOPIAN"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1122 , 872 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ICEGIANT"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 994 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ICEGIANT"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1173 , 770 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ROCKGIANT"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 994 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ROCKGIANT"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1173 , 821 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_TERRANGIANT"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 994 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_TERRANGIANT"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1173 , 872 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_JUNGLE"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1045 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_JUNGLE"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1224 , 770 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_FRACTURED"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1045 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_FRACTURED"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1224 , 872 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_AMMONIA0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1453 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_CARBON0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1504 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_CHLORINE0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1555 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_CORELESS0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1606 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ECCENTRIC0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1657 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ECUMENOPOLIS0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1708 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_FOREST0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1759 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_GELID0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1453 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_GOLDILOCK0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1504 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_HELIUM0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1555 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_HYCEAN0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1606 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_IRRADIATED0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1657 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_LAVA0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1708 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_MESO0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1759 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_PLANETAR0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1453 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_PROTO"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1504 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_RELIC0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1555 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_ROGUE0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1606 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_SILICATE0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1657 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_TUNDRA0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1708 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWICON_PLANET_VALERIAN0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1759 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_AMMONIA0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1096 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_CARBON0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1147 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_CHLORINE0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1198 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_CORELESS0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1249 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ECCENTRIC0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1300 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ECUMENOPOLIS0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1351 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_FOREST0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1402 , 1 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_GELID0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1096 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_GOLDILOCK0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1147 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_HELIUM0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1198 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_HYCEAN0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1249 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_IRRADIATED0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1300 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_LAVA0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1351 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_MESO0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1402 , 52 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_PLANETAR0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1096 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_PROTO"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1147 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_RELIC0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1198 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_ROGUE0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1249 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_SILICATE0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1300 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_TUNDRA0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1351 , 103 , 50 , 50 ]
+brush
+	name "MAINVIEWUNDETECTEDICON_PLANET_VALERIAN0"
+	content "Simple"
+	fileName "Icons_planets_maelstrom.dds"
+	pixelBox [ 1402 , 103 , 50 , 50 ]
+

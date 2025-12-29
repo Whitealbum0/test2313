@@ -1,0 +1,159 @@
+{
+    "version": 0,
+    "target_filters": [
+    {
+        "target_filter_id": "player_buffs_is_ai_fleet_add_targets",
+        "target_filter":
+        {
+            "unit_types": [
+                "capital_ship",
+				"titan",
+				"corvette",
+				"frigate",
+				"cruiser",
+				"super_capital_ship"
+            ],
+            "ownerships": [
+                "self"
+			],
+            "constraints": [
+            {
+                "constraint_type": "composite_not",
+                "constraint":
+                {
+                    "constraint_type": "is_in_fleet"
+                }
+            },
+            {
+                "constraint_type": "composite_not",
+                "constraint":
+                {
+                    "constraint_type": "has_buff",
+					"buff": "special_operation_unit",
+					"include_pending_buffs": true
+                }
+            },
+            {
+                "constraint_type": "composite_not",
+                "constraint":
+                {
+                    "constraint_type": "has_ship_role",
+					"ship_roles": [
+						"explore"
+					]
+                }
+            },
+            {
+                "constraint_type": "composite_not",
+                "constraint":
+                {
+                    "constraint_type": "is_structure_builder"
+                }
+            }],
+            "exemptions": [
+                "is_dead"]
+        }
+    },
+    {
+        "target_filter_id": "player_buffs_is_ai_fleet_starbase_add_targets",
+        "target_filter":
+        {
+            "unit_types": [
+                "starbase"
+            ],
+            "ownerships": [
+                "self"
+			],
+            "constraints": [
+            {
+                "constraint_type": "composite_not",
+                "constraint":
+                {
+                    "constraint_type": "is_in_fleet"
+                }
+            },
+            {
+                "constraint_type": "has_mutation",
+				"mutation": "enable_can_hyperspace"
+            }],
+            "exemptions": [
+                "is_dead"]
+        }
+    },
+    {
+        "target_filter_id": "player_buffs_is_ai_fleet_targets",
+        "target_filter":
+        {
+            "unit_types": [
+                "capital_ship",
+				"titan",
+				"super_capital_ship"
+            ],
+            "ownerships": [
+                "self"
+			],
+            "constraints": [
+            {
+                "constraint_type": "is_in_fleet"
+            }],
+            "exemptions": [
+                "is_dead"]
+        }
+    },
+    {
+        "target_filter_id": "player_buffs_is_ai_targets",
+        "target_filter":
+        {
+            "unit_types": [
+                "capital_ship",
+				"titan",
+				"starbase",
+				"frigate",
+				"cruiser",
+				"super_capital_ship",
+				"structure"
+            ],
+            "ownerships": [
+                "self"
+			],
+            "exemptions": [
+                "is_dead"]
+        }
+    },
+    {
+        "target_filter_id": "player_buffs_is_ai_unity_targets",
+        "target_filter":
+        {
+            "unit_types": [
+                "capital_ship",
+				"titan",
+				"super_capital_ship"
+            ],
+            "ownerships": [
+                "self"
+			],
+            "constraints": [
+            {
+				"constraint_type": "has_buff",
+				"buff": "advent_unity_follower_on_ship"
+            }],
+            "exemptions": [
+                "is_dead"]
+        }
+    }],
+    "action_values": [
+    {
+        "action_value_id": "cooldown_duration",
+        "action_value":
+        {
+            "values": [999999999.0]
+        }
+    },
+    {
+        "action_value_id": "fleet_unit_execution_interval",
+        "action_value":
+        {
+            "values": [10.0]
+        }
+    }]
+}

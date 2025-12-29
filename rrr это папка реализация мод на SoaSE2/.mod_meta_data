@@ -1,0 +1,11 @@
+{
+    "compatibility_version": 2,
+    "target_game_version": 1.50,
+    "display_version": "5.5.8",
+    "display_name": "RRR 5.5.8",
+    "short_description": "RRR 5.5.8",
+    "logos": {
+        "large_logo": "header.png",
+        "small_logo": "header.png"
+    }
+}

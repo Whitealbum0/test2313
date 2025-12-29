@@ -1,0 +1,36 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 6,
+    "field": "military_revival",
+    "field_coord": [13, 2],
+    "research_time": 1435,
+    "price":
+    {
+        "credits": 0,
+        "metal": 7012.5,
+        "crystal": 7012.5
+    },
+	"exotic_price": [
+        {
+            "exotic_type": "research",
+            "count": 5
+        }],
+    "unit_modifiers": [
+    {
+        "modifier_type": "ability_cooldown_duration",
+        "value_behavior": "scalar",
+        "value": -0.25
+    },
+    {
+        "modifier_type": "ability_range",
+        "value_behavior": "scalar",
+        "value": 0.25
+    }],
+    "prerequisites": [["ability_tier_2_v"]],
+    "name": "research_subject.ability_name",
+    "name_uppercase": "research_subject.ability_name_upper",
+    "description": "research_subject.ability_description",
+    "hud_icon": "ability_range_hud_icon",
+    "tooltip_picture": "ability_range_tooltip_picture"
+}

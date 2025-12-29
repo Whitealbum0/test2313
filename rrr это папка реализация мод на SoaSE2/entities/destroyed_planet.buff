@@ -1,0 +1,40 @@
+{
+    "version": 0,
+    "stacking_limit":
+    {
+        "stacking_limit": "fixed_one",
+        "stacking_limit_met_behavior": "preserve_existing_buff"
+    },
+    "stacking_ownership_type": "for_all_players",
+    "restart_other_stacked_buffs_when_started": true,
+    "planet_modifiers": [
+    {
+        "buff_planet_modifier_id": "max_population_points_modifier"
+    }],
+    "unit_mutations": [
+        "disable_can_be_colonized"
+    ],
+    "time_actions": [
+    {
+		"first_action_delay_time_value": "fixed_one",
+        "execution_interval_count_value": "fixed_one",
+        "action_group":
+        {
+            "actions": [
+            {
+                "action_type": "use_unit_operators_on_single_unit",
+                "destination_unit":
+                {
+                    "unit_type": "current_spawner"
+                },
+                "operators": [
+                {
+                    "operator_type": "apply_population_damage",
+                    "damage_source": "ability",
+                    "population_damage_value": "uniforms_current_spawner_current_population_points",
+                    "population_reduction_type": "all_equally"
+                }]
+            }]
+        }
+    }]
+}

@@ -1,0 +1,31 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 6,
+    "field": "military_energy",
+    "field_coord": [12, 4],
+    "research_time": 1390,
+    "price":
+    {
+        "credits": 10000,
+        "metal": 3750,
+        "crystal": 3750
+    },
+    "exotic_price": [
+    {
+        "exotic_type": "research",
+        "count": 5
+    }],
+    "weapon_modifiers": [
+    {
+        "value_behavior": "scalar",
+        "modifier_type": "damage",
+        "value": 0.15
+    }],
+    "prerequisites": [["damage_tier_2_a"]],
+    "name": "research_subject.damage_1_name",
+    "name_uppercase": "research_subject.damage_1_name_upper",
+    "description": "research_subject.damage_1_description",
+    "hud_icon": "weapon_damage_hud_icon",
+    "tooltip_picture": "weapon_damage_tooltip_picture"
+}

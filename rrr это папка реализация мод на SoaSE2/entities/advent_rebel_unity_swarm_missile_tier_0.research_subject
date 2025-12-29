@@ -1,0 +1,22 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_advent_rebel_repeatables",
+    "field_coord": [5, 0],
+    "research_time": 627.5,
+    "price":
+    {
+        "credits": 3500.0,
+        "metal": 1312.5,
+        "crystal": 1312.5
+    },
+    "name": "research_subject.advent_rebel_unity_swarm_missile_name",
+    "name_uppercase": "research_subject.advent_rebel_unity_swarm_missile_name_upper",
+    "description": "research_subject.advent_rebel_unity_swarm_missile_description",
+    "hud_icon": "advent_upgrade_missile_weapon_targeting_research_subject_hud_icon",
+    "tooltip_picture": "advent_upgrade_missile_weapon_targeting_research_subject_tooltip_picture",
+    "extra_text_filter_strings": [
+        "research_text_filter_faction",
+        "research_text_filter_rebel"]
+}

@@ -1,0 +1,47 @@
+﻿TXT2
+SinsArchiveVersion 194
+entityType "Buff"
+onReapplyDuplicateType "PrioritizeNewBuffs"
+buffStackingLimitType "ForAllPlayers"
+stackingLimit -1
+buffExclusivityForAIType "ExclusiveForAllPlayers"
+isInterruptable FALSE
+isChannelling FALSE
+numInstantActions 1
+instantAction
+	buffInstantActionType "PlayPersistantAttachedEffect"
+	instantActionTriggerType "OnDelay"
+	delayTime 0.000000
+	effectInfo
+		effectAttachInfo
+			attachType "Center"
+		smallEffectName "Ability_WailoftheSacrificed_Frigate"
+		mediumEffectName "Ability_WailoftheSacrificed_Capship"
+		largeEffectName "Ability_WailoftheSacrificed_Titan"
+		soundID ""
+numPeriodicActions 0
+numOverTimeActions 2
+overTimeAction
+	buffOverTimeActionType "RestorePlanetHealth"
+	planetHealthRestoreRate
+		Level:0 30.000000
+		Level:1 40.000000
+		Level:2 50.000000
+		Level:3 60.000000
+overTimeAction
+	buffOverTimeActionType "RestoreAllegiance"
+	allegianceRestoreRate
+		Level:0 0.03000
+		Level:1 0.04000
+		Level:2 0.05000
+		Level:3 0.06000
+numEntityModifiers 0
+numEntityBoolModifiers 0
+numFinishConditions 1
+finishCondition
+	finishConditionType "TimeElapsed"
+	time
+		Level:0 100.000000
+		Level:1 100.000000
+		Level:2 100.000000
+		Level:3 100.000000

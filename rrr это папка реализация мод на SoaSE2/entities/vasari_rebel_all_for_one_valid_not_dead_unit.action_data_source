@@ -1,0 +1,28 @@
+{
+    "version": 0,
+    "target_filters": [
+    {
+        "target_filter_id": "vasari_rebel_all_for_one_valid_not_dead_unit_minor_faction_target_filter",
+        "target_filter":
+        {
+            "unit_types": [
+                "planet"
+            ],
+            "ownerships": [
+                "self"
+            ],
+            "constraints": [
+            {
+                "constraint_type": "is_home_planet"
+            }]
+        }
+    }],
+    "action_values": [
+    {
+        "action_value_id": "vasari_rebel_all_for_one_valid_not_dead_unit_duration",
+        "action_value":
+        {
+            "values": [2.5]
+        }
+    }]
+}

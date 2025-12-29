@@ -1,0 +1,50 @@
+{
+    "version": 0,
+    "target_filters": [
+    {
+        "target_filter_id": "focusing_lens_planet_target_filter",
+        "target_filter":
+        {
+            "unit_types": [
+                "planet"
+            ],
+            "ownerships": [
+                "self"
+			]
+        }
+    },
+    {
+        "target_filter_id": "focusing_lens_cannon_target_filter",
+        "target_filter":
+        {
+            "unit_definitions": [
+                "advent_deliverance_engine_structure",
+				"trader_shield_generator_structure",
+				"trader_orbital_cannon_structure",
+				"vasari_kostura_cannon_structure",
+				"vasari_dark_fleet_tower_buff_agent"
+            ],
+            "ownerships": [
+                "self"
+			]
+        }
+    }],
+    "action_values": [
+    {
+        "action_value_id": "focusing_lens_ability_range_scalar",
+        "action_value":
+        {
+            "values": [1000.0]
+        }
+    }],
+    "buff_unit_modifiers": [
+    {
+        "buff_unit_modifier_id": "focusing_lens_ability_range_modifier",
+        "buff_unit_modifier":
+        {
+            "modifier_type": "ability_range",
+            "value_behavior": "scalar",
+            "value_id": "focusing_lens_ability_range_scalar"
+        }
+    }]
+}

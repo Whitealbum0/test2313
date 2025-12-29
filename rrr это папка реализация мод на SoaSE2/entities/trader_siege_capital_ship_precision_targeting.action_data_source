@@ -1,0 +1,83 @@
+{
+    "version": 0,
+    "level_count": 5,
+    "action_values": [
+    {
+        "action_value_id": "precision_targeting_antimatter_cost_value",
+        "action_value":
+        {
+            "values": [75.0, 75.0, 75.0, 75.0, 75.0]
+        }
+    },
+    {
+        "action_value_id": "precision_targeting_bonus_damage_value",
+        "action_value":
+        {
+            "transform_type": "per_raw_damage_dealt",
+            "values": [0.075, 0.15, 0.225, 0.3, 0.375]
+        }
+    },
+    {
+        "action_value_id": "precision_targeting_cooldown_time_value",
+        "action_value":
+        {
+            "values": [60.0, 75.0, 90.0, 105.0, 120.0]
+        }
+    },
+    {
+        "action_value_id": "precision_targeting_duration_value",
+        "action_value":
+        {
+            "values": [15.0, 30.0, 45.0, 60.0, 75.0]
+        }
+    },
+    {
+        "action_value_id": "precision_targeting_max_linear_speed_value",
+        "action_value":
+        {
+            "values": [0.15, 0.3, 0.45, 0.6, 0.75]
+        }
+    },
+    {
+        "action_value_id": "precision_targeting_max_angular_speed_value",
+        "action_value":
+        {
+            "values": [0.15, 0.3, 0.45, 0.6, 0.75]
+        }
+    },
+    {
+        "action_value_id": "precision_targeting_max_linear_acceleration_value",
+        "action_value":
+        {
+            "values": [0.15, 0.3, 0.45, 0.6, 0.75]
+        }
+    }],
+    "buff_unit_modifiers": [
+    {
+        "buff_unit_modifier_id": "precision_targeting_max_linear_speed_modifier",
+        "buff_unit_modifier":
+        {
+            "modifier_type": "max_linear_speed",
+            "value_behavior": "scalar",
+            "value_id": "precision_targeting_max_linear_speed_value"
+        }
+    },
+    {
+        "buff_unit_modifier_id": "precision_targeting_max_linear_acceleration_modifier",
+        "buff_unit_modifier":
+        {
+            "modifier_type": "max_linear_acceleration",
+            "value_behavior": "scalar",
+            "value_id": "precision_targeting_max_linear_acceleration_value"
+        }
+    },
+    {
+        "buff_unit_modifier_id": "precision_targeting_max_angular_speed_modifier",
+        "buff_unit_modifier":
+        {
+            "modifier_type": "max_angular_speed",
+            "value_behavior": "scalar",
+            "value_id": "precision_targeting_max_angular_speed_value"
+        }
+    }]
+}

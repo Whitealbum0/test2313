@@ -1,0 +1,31 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 5,
+    "field": "military_assault",
+    "field_coord": [10, 0],
+    "research_time": 1300,
+    "price":
+    {
+        "credits": 0,
+        "metal": 5100,
+        "crystal": 5100
+    },
+    "exotic_price": [
+    {
+        "exotic_type": "research",
+        "count": 4
+    }],
+    "weapon_modifiers": [
+    {
+        "value_behavior": "scalar",
+        "modifier_type": "damage",
+        "value": 0.15
+    }],
+    "prerequisites": [["damage_tier_0_v"]],
+    "name": "research_subject.damage_1_name",
+    "name_uppercase": "research_subject.damage_1_name_upper",
+    "description": "research_subject.damage_1_description",
+    "hud_icon": "weapon_damage_hud_icon",
+    "tooltip_picture": "weapon_damage_tooltip_picture"
+}

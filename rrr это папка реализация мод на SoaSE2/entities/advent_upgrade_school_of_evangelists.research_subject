@@ -1,0 +1,22 @@
+{
+    "version": 0,
+    "domain": "civilian",
+    "tier": 4,
+    "field": "civilian_reclamation",
+    "field_coord": [8, 8],
+    "research_time": 525.0,
+    "price":
+    {
+        "credits": 1400.0,
+        "metal": 600.0,
+        "crystal": 1200.0
+    },
+    "prerequisites": [
+        ["advent_unlock_school_of_evangelists_unit_item"]
+    ],
+    "name": "advent_upgrade_school_of_evangelists_name",
+    "name_uppercase": "advent_upgrade_school_of_evangelists_name_uppercase",
+	"description": "advent_upgrade_school_of_evangelists_description",
+    "hud_icon": "advent_upgrade_school_of_evangelists_hud_icon",
+    "tooltip_picture": "map_art_conversion"
+}

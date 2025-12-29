@@ -1,0 +1,15 @@
+{
+    "version": 0,
+    "action_data_source": "vasari_rebel_all_for_one_valid_not_dead_unit",
+    "passive_actions":
+    {
+		"persistant_buff": "vasari_rebel_all_for_one_valid_not_dead_unit_minor_faction"
+    },
+    "gui":
+    {
+        "hud_icon": "advent_unity_scorn_ability_hud_icon",
+        "tooltip_picture": "advent_unity_scorn_ability_tooltip_picture",
+        "name": "advent_unity_scorn_ability_name",
+        "description": "advent_unity_scorn_ability_description"
+    }
+}

@@ -1,0 +1,31 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 5,
+    "field": "military_armament",
+    "field_coord": [11, 2],
+    "research_time": 1345,
+    "price":
+    {
+        "credits": 9000,
+        "metal": 3375,
+        "crystal": 3375
+    },
+    "exotic_price": [
+    {
+        "exotic_type": "research",
+        "count": 4
+    }],
+    "weapon_modifiers": [
+    {
+        "value_behavior": "scalar",
+        "modifier_type": "cooldown_duration",
+        "value": -0.15
+    }],
+    "prerequisites": [["damage_tier_6_t"]],
+    "name": "research_subject.damage_2_name",
+    "name_uppercase": "research_subject.damage_2_name_upper",
+    "description": "research_subject.damage_2_description",
+    "hud_icon": "weapon_reload_hud_icon",
+    "tooltip_picture": "weapon_reload_tooltip_picture"
+}

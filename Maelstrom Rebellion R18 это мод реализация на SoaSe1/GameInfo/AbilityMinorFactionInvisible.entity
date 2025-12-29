@@ -1,0 +1,74 @@
+﻿TXT2
+SinsArchiveVersion 194
+entityType "Ability"
+buffInstantActionType "ApplyBuffToTargetsInRadiusWithTravel"
+instantActionTriggerType "AlwaysPerform"
+buffType "BuffMinorFactionInvisibleSpawn"
+targetFilter
+	numOwnerships 2
+	ownership "Player"
+	ownership "Friendly"
+	numObjects 5
+	object "CapitalShip"
+	object "Frigate"
+	object "Titan"
+	object "Corvette"
+	object "Fighter"
+	numSpaces 1
+	space "Normal"
+	numConstraints 0
+range
+	Level:0 15000.000000
+	Level:1 20000.000000
+	Level:2 25000.000000
+	Level:3 30000.000000
+maxTargetCount
+	Level:0 20.000000
+	Level:1 40.000000
+	Level:2 -1.000000
+	Level:3 -1.000000
+effectInfo
+	effectAttachInfo
+		attachType "Invalid"
+	smallEffectName ""
+	mediumEffectName ""
+	largeEffectName ""
+	soundID ""
+travelSpeed 1000.000000
+effectStaggerDelay 0.000000
+hasWeaponEffects FALSE
+needsToFaceTarget FALSE
+canCollideWithTarget TRUE
+moveThruTarget FALSE
+isUltimateAbility FALSE
+maxNumLevels 3
+levelSourceType "ResearchFloatModifierValue"
+sourceResearchFloatModifierType "MinorFactionAbilityLevel"
+aiUseTime "OnlyWhenManyTargetsInRange"
+onlyAutoCastWhenTargetCountExceedsAmount
+	Level:0 10.000000
+	Level:1 15.000000
+	Level:2 20.000000
+	Level:3 25.000000
+aiUseTargetCondition "Any"
+isAutoCastAvailable TRUE
+isAutoCastOnByDefault TRUE
+pickRandomPlanetToExploreForAutoCastTarget FALSE
+ignoreNonCombatShipsForAutoCastTarget TRUE
+onlyAutoCastWhenDamageTakenExceedsPerc 0.000000
+useCostType "None"
+cooldownTime
+	Level:0 360.000000
+	Level:1 360.000000
+	Level:2 360.000000
+	Level:3 360.000000
+orderAcknowledgementType "ONGENERALORDERISSUED"
+researchPrerequisites
+	NumResearchPrerequisites 0
+	RequiredFactionNameID ""
+	RequiredCompletedResearchSubjects 0
+nameStringID "IDS_ABILITY_MINORFACTIONINVISIBLE_NAME"
+descStringID "IDS_ABILITY_MINORFACTIONINVISIBLE_DESCRIPTION"
+hudIcon "HUDICON_ABILITY_MINORFACTIONINVISIBLE"
+smallHudIcon "HUDICON_ABILITY_MINORFACTIONINVISIBLE"
+infoCardIcon ""

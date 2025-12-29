@@ -1,0 +1,50 @@
+{
+    "version": 0,
+    "spatial":
+    {
+        "can_collide": false
+    },
+    "user_interface":
+    {
+        "can_show_mesh_overlays": false,
+        "under_cursor_type": "sphere"
+    },
+    "ai_attack_target":
+    {
+        "attack_priority": 0.0,
+        "is_always_a_threat": false,
+        "attack_target_type": "none"
+    },
+    "target_filter_unit_type": "untargetable",
+	"is_buff_agent": true,
+    "abilities": [
+    {
+        "abilities": [
+            "player_buffs_phase_space_invulnerable",
+			"player_buffs_trader",
+			"npc_player_buffs",
+			"npc_planet_shield",
+			"vasari_rebel_all_for_one_valid_not_dead_unit_minor_faction",
+			"npc_home_protection"
+        ]
+    },
+    {
+        "abilities": [
+            "player_buffs_phase_space_invulnerable",
+			"player_buffs_trader",
+			"npc_player_buffs",
+			"danoba_trade_ship_vision",
+			"npc_planet_shield",
+			"vasari_rebel_all_for_one_valid_not_dead_unit_minor_faction",
+			"npc_home_protection"
+        ],
+		"required_player": "danoba_free_miners_npc"
+    }],
+    "skin_groups": [
+    {
+        "skins": [
+            "player_buffs"]
+    }],
+    "action_effect_size": "small_unit",
+	"can_join_fleet": false
+}

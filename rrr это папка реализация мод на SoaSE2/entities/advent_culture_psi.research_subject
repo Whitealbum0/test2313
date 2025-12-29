@@ -1,0 +1,19 @@
+{
+    "version": 0,
+    "domain": "military",
+    "tier": 2,
+    "field": "military_advent_repeatables",
+    "field_coord": [5, 0],
+    "research_time": 627.5,
+    "price":
+    {
+        "credits": 3500.0,
+        "metal": 1312.5,
+        "crystal": 1312.5
+    },
+    "name": "research_subject.advent_culture_psi_name",
+    "name_uppercase": "research_subject.advent_culture_psi_name_upper",
+    "description": "research_subject.advent_culture_psi_description",
+    "hud_icon": "advent_rebel_loot_collection_research_subject_hud_icon",
+    "tooltip_picture": "advent_rebel_loot_collection_research_subject_tooltip_picture"
+}

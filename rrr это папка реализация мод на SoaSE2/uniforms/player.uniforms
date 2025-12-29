@@ -1,0 +1,230 @@
+{
+	"fleet_factory_rally_subspace_speed": 625.0,
+    "fleet_factory_rally_hyperspace_speed": 215000.0,
+    "fleet_factory_rally_hyperspace_speed_between_stars": 752500.0,
+	"overwrite_pickable_players": true,
+    "pickable_players": [
+        "trader_loyalist_rrr",
+        "trader_rebel_rrr",
+        "advent_rebel_rrr",
+        "advent_loyalist_rrr",
+        "vasari_loyalist_rrr",
+        "vasari_rebel_rrr"
+    ],
+    "npc_players_with_reputation": [
+        "alutar_enclave_npc",
+        "arankul_mercenaries_npc",
+        "free_minds_of_hobari_npc",
+        "grost_scrappers_union_npc",
+		"renzos_resistance_fighters_npc",
+		"korvaska_war_profiteers_npc",
+		"danoba_free_miners_npc",
+		"naibor_liberation_front_npc",
+		"yannock_ordnance_specialists_npc",
+		"nilari_cultists_npc",
+		"laesinda_dominion_npc",
+		"anundi_collective_npc"
+    ],
+    "npc":
+    {
+        "break_alliance_duration": 30,
+        "reputation_level_texts": [
+            "npc_reputation_level.1",
+            "npc_reputation_level.2",
+            "npc_reputation_level.3",
+            "npc_reputation_level.4"
+        ],
+        "auction_cooldown_durations": [
+            [300.0, 480.0],
+            [280.0, 460.0],
+            [260.0, 440.0],
+            [240.0, 420.0]
+        ],
+        "npc_level_minimum_fleet_supply_thresholds": [400, 800, 1200, 2400],
+        "asset_market":
+        {
+            "demand_level_change_thresholds": [800.0, 1400.0, 2400.0, 4000.0],
+            "demand_level_change_cooldown_duration": 150,
+            "demand_levels": [
+            {
+                "buy_credits_cost_scalar": -0.8,
+                "sell_credits_received_scalar": -0.8,
+                "name": "npc_asset_market_demand_level_lowest",
+                "color": "npc_asset_market_demand_level_lowest",
+                "hud_icon": "market_demand_lowest_hud_icon"
+            },
+            {
+                "buy_credits_cost_scalar": -0.4,
+                "sell_credits_received_scalar": -0.4,
+                "name": "npc_asset_market_demand_level_low",
+                "color": "npc_asset_market_demand_level_low",
+                "hud_icon": "market_demand_low_hud_icon"
+            },
+            {
+                "buy_credits_cost_scalar": 0,
+                "sell_credits_received_scalar": 0,
+                "name": "npc_asset_market_demand_level_normal",
+                "color": "npc_asset_market_demand_level_normal",
+                "hud_icon": "market_demand_normal_hud_icon",
+                "is_visible_in_npc_markets_window": false
+            },
+            {
+                "buy_credits_cost_scalar": 0.4,
+                "sell_credits_received_scalar": 0.4,
+                "name": "npc_asset_market_demand_level_high",
+                "color": "npc_asset_market_demand_level_high",
+                "hud_icon": "market_demand_high_hud_icon"
+            },
+            {
+                "buy_credits_cost_scalar": 0.8,
+                "sell_credits_received_scalar": 0.8,
+                "name": "npc_asset_market_demand_level_highest",
+                "color": "npc_asset_market_demand_level_highest",
+                "hud_icon": "market_demand_highest_hud_icon"
+            }],
+            "initial_demand_level": 2
+        },
+        "npc_tags": [
+        {
+            "name": "naibor_allies",
+            "localized_name": "npc_tag_name.naibor"
+        },
+        {
+            "name": "pirates",
+            "localized_name": "npc_tag_name.pirates"
+        },
+        {
+            "name": "naibor",
+            "localized_name": "npc_tag_name.naibor"
+        },
+        {
+            "name": "pranast",
+            "localized_name": "npc_tag_name.pranast"
+        },
+        {
+            "name": "jiskun",
+            "localized_name": "npc_tag_name.jiskun"
+        },
+        {
+            "name": "viturak",
+            "localized_name": "npc_tag_name.viturak"
+        },
+        {
+            "name": "aluxian",
+            "localized_name": "npc_tag_name.aluxian"
+        },
+        {
+            "name": "yannock",
+            "localized_name": "npc_tag_name.yannock"
+        },
+        {
+            "name": "eivonn",
+            "localized_name": "npc_tag_name.eivonn"
+        },
+        {
+            "name": "renzo",
+            "localized_name": "npc_tag_name.renzo"
+        },
+        {
+            "name": "grost",
+            "localized_name": "npc_tag_name.grost"
+        },
+        {
+            "name": "danoba",
+            "localized_name": "npc_tag_name.danoba"
+        },
+        {
+            "name": "alutar",
+            "localized_name": "npc_tag_name.alutar"
+        },
+        {
+            "name": "hobari",
+            "localized_name": "npc_tag_name.hobari"
+        },
+        {
+            "name": "nilari",
+            "localized_name": "npc_tag_name.nilari"
+        },
+        {
+            "name": "anundi",
+            "localized_name": "npc_tag_name.anundi"
+        },
+        {
+            "name": "laesinda",
+            "localized_name": "npc_tag_name.laesinda"
+        },
+        {
+            "name": "arankul",
+            "localized_name": "npc_tag_name.arankul"
+        },
+        {
+            "name": "korvaska",
+            "localized_name": "npc_tag_name.korvaska"
+        },
+        {
+            "name": "skaransul",
+            "localized_name": "npc_tag_name.skaransul"
+        }],
+        "forced_alliances": [
+        {
+            "npcs": [
+				"naibor_liberation_front_npc",
+				"danoba_free_miners_npc"
+			]
+        },
+        {
+            "npcs": [
+				"naibor_liberation_front_npc",
+				"renzos_resistance_fighters_npc"
+			]
+        },
+        {
+            "npcs": [
+				"naibor_liberation_front_npc",
+				"grost_scrappers_union_npc"
+			]
+        },
+        {
+            "npcs": [
+				"naibor_liberation_front_npc",
+				"eivonns_frigates_npc"
+			]
+        },
+        {
+            "npcs": [
+				"naibor_liberation_front_npc",
+				"pranast_united_npc"
+			]
+        },
+        {
+            "npcs": [
+				"naibor_liberation_front_npc",
+				"yannock_ordnance_specialists_npc"
+			]
+        },
+        {
+            "npcs": [
+				"naibor_liberation_front_npc",
+				"militia"
+			]
+        },
+        {
+            "npcs": [
+				"naibor_liberation_front_npc",
+				"guardian_npc"
+			]
+        },
+        {
+            "npcs": [
+				"naibor_liberation_front_npc",
+				"naibor_liberation_front_npc"
+			]
+        },
+        {
+            "npcs": [
+				"pirate_npc",
+				"renzos_resistance_fighters_npc"
+			]
+        }]
+    }
+}

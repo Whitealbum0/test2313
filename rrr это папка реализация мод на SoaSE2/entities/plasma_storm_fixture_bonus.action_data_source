@@ -1,0 +1,49 @@
+{
+    "version": 0,
+    "target_filters": [
+    {
+        "target_filter_id": "plasma_storm_fixture_bonus_target_filter",
+        "target_filter":
+        {
+            "unit_types": [
+                "capital_ship",
+                "corvette",
+                "cruiser",
+                "frigate",
+                "starbase",
+                "strikecraft",
+                "structure",
+                "super_capital_ship",
+                "titan"
+            ],
+            "ownerships": [
+                "enemy",
+                "friendly",
+                "none"
+            ],
+            "constraints": [
+            {
+                "constraint_type": "composite_or",
+                "constraints": [
+                {
+                    "constraint_type": "is_carrier"
+                },
+                {
+                    "constraint_type": "is_unit_factory",
+					"must_be_functional": true
+                },
+                {
+                    "constraint_type": "has_weapon",
+					"tag": "missile"
+                },
+                {
+                    "constraint_type": "has_weapon",
+					"tag": "phasemissile"
+                }]
+            }],
+            "exemptions": [
+                "is_dead"
+			]
+        }
+    }]
+}
